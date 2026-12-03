@@ -27,14 +27,14 @@ I describe each demo in an `app.yaml` specification: PostgreSQL tables and field
 Board traders buy whole sheets but also sell halves and thirds. The specification models stock by warehouse and captures conversion rules for partial sheets. The generated sales and sale-line routes apply those conversions when a sale needs pieces from a whole sheet, keeping whole sheets and loose pieces distinct in inventory.
 
 **Code walkthrough:** `app.yaml` → `generated/api/routes/sales.js` and `sale_lines.js` → PostgreSQL migrations.  
-[View the MDF demo and product walkthrough](https://sharifylabs.com/mdf/)
+[View the MDF demo and product walkthrough](https://sharifylabs.com/mdf/) · [Browse the demo source](https://github.com/Ahmad-Wali-Sh/demo-mdf)
 
 ### Oil & Gas Loading · Loading orders and tanker trips
 
 One order can be fulfilled by multiple tanker trips. The specification defines the trip states from issue through unloading, requires a loaded or delivered quantity at the relevant step, and prevents closing an order while trips are still open. AppGen generates the Express transition handlers and React screens for those workflows.
 
 **Code walkthrough:** `app.yaml` → `generated/api/routes/loading_orders.js` and `trips.js` → PostgreSQL migrations.  
-[View the Oil & Gas demo and product walkthrough](https://sharifylabs.com/oilgas/)
+[View the Oil & Gas demo and product walkthrough](https://sharifylabs.com/oilgas/) · [Browse the demo source](https://github.com/Ahmad-Wali-Sh/demo-oilgas)
 
 ## Engineering case study: ShowPage
 
