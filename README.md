@@ -10,13 +10,6 @@ I build business applications from the user interface through the API, database,
 
 [Portfolio](https://sharifylabs.com/) · [Résumé](https://sharifylabs.com/resume/) · [LinkedIn](https://www.linkedin.com/in/ahmad-wali-sharify-53baa5297) · [Contact](https://sharifylabs.com/contact/)
 
-## Engineering case study: ShowPage
-
-I built ShowPage so people can publish a portfolio without maintaining their own website. In Next.js, I separated the editing dashboard from the public profile route. A public profile uses one stable username URL, renders the same portfolio data through a choice of templates, and generates its own metadata for link previews. That lets an author change the look of a portfolio without moving it or rewriting its content.
-
-**Stack:** Next.js, Supabase, Vercel  
-[Read the case study](https://sharifylabs.com/work/showpage/) · [View a live profile](https://www.showpage.me/sharify)
-
 ## Products at Sharify Labs
 
 - [Estate Book](https://sharifylabs.com/work/estate-book/) · Multi-tenant property operations with offline workflows.
@@ -24,6 +17,13 @@ I built ShowPage so people can publish a portfolio without maintaining their own
 - [AppGen](https://sharifylabs.com/work/appgen/) · A Go tool that generates a React frontend and Express API from one specification.
 
 [Full product catalog](https://sharifylabs.com/products/)
+
+## Engineering case study: ShowPage
+
+I built ShowPage so people can publish a portfolio without maintaining their own website. In Next.js, I separated the editing dashboard from the public profile route. A public profile uses one stable username URL, renders the same portfolio data through a choice of templates, and generates its own metadata for link previews. That lets an author change the look of a portfolio without moving it or rewriting its content.
+
+**Stack:** Next.js, Supabase, Vercel  
+[Read the case study](https://sharifylabs.com/work/showpage/) · [View a live profile](https://www.showpage.me/sharify)
 
 ## Engineering and teaching
 
