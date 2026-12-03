@@ -18,6 +18,24 @@ I build business applications from the user interface through the API, database,
 
 [Full product catalog](https://sharifylabs.com/products/)
 
+## Code case studies: Built with AppGen
+
+I describe each demo in an `app.yaml` specification: PostgreSQL tables and fields, relationships, workflow rules, and screens. AppGen turns that specification into a React frontend, Express routes, and SQL migrations. These case studies describe the generated apps. The AppGen source repository is private.
+
+### MDF System · From partial-sheet sales to stock movements
+
+Board traders buy whole sheets but also sell halves and thirds. The specification models stock by warehouse and captures conversion rules for partial sheets. The generated sales and sale-line routes apply those conversions when a sale needs pieces from a whole sheet, keeping whole sheets and loose pieces distinct in inventory.
+
+**Code walkthrough:** `app.yaml` → `generated/api/routes/sales.js` and `sale_lines.js` → PostgreSQL migrations.  
+[View the MDF demo and product walkthrough](https://sharifylabs.com/mdf/)
+
+### Oil & Gas Loading · Loading orders and tanker trips
+
+One order can be fulfilled by multiple tanker trips. The specification defines the trip states from issue through unloading, requires a loaded or delivered quantity at the relevant step, and prevents closing an order while trips are still open. AppGen generates the Express transition handlers and React screens for those workflows.
+
+**Code walkthrough:** `app.yaml` → `generated/api/routes/loading_orders.js` and `trips.js` → PostgreSQL migrations.  
+[View the Oil & Gas demo and product walkthrough](https://sharifylabs.com/oilgas/)
+
 ## Engineering case study: ShowPage
 
 I built ShowPage so people can publish a portfolio without maintaining their own website. In Next.js, I separated the editing dashboard from the public profile route. A public profile uses one stable username URL, renders the same portfolio data through a choice of templates, and generates its own metadata for link previews. That lets an author change the look of a portfolio without moving it or rewriting its content.
