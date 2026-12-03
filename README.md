@@ -1,34 +1,41 @@
-Full Stack Engineer · React · Django · Express · Next.js  <br />
-I build real-world systems: SaaS platforms, management tools, and browser experiences. Open to remote teams.
+# Ahmad Wali Sharify
 
----
+**Full-stack software engineer · Sharify Labs**
 
-## What I Build
-- Web applications and SaaS platforms
-- REST APIs and backend systems  
-- Management systems (pharmacy, CRM, tailoring, POS)
-- Interactive browser experiences With Godot and Moho Pro
+> I build software for real operations.
 
-## What I Do Beyond Code
-- Taught full stack development to 50+ students
-- Created open learning resources for the community
-- Contributing to Open Source Project
+I build business applications from the user interface through the API, database, and deployment. Over 5+ years, my work has included pharmacy inventory and sales, multi-tenant real estate software, a publishing platform, and tools for generating web applications.
 
-## Stack
-**Frontend:** React, Next.js, TailwindCSS, TypeScript, SASS  
-**Backend:** Django, Express, Prisma  
-**Database:** PostgreSQL, Supabase, MySQL  
-**Cloud:** AWS (learning), Vercel, Railway  
+**Herat, Afghanistan · UTC+4:30 · Open to international remote engineering roles**
 
-## Featured Projects
-- 💊 [Pharmacy System](link) — Full Pharmacy Industry Management Platform - React · Django
-- 👔 [Tailor System](link) — Order management platform for tailors - React · Django
-- 🤳 [Showpage](link) — Show Yourself Elegantly | Mutiple Themed Portfolio Builder For Everyone · Next.js
-- ☕ [Cafe Dashboard](link) — Resturant Menu Management · React and Supabase
-- 🖥  [Browser OS](link) — A Full OS experience in React 
+[Portfolio](https://sharifylabs.com/) · [Résumé](https://sharifylabs.com/resume/) · [LinkedIn](https://www.linkedin.com/in/ahmad-wali-sharify-53baa5297) · [Contact](https://sharifylabs.com/contact/)
 
-## Hire Me
-- 📧 ahmadwalisharifybtc@gmail.com
-- 🌐 [Portfolio](link) 
-- 💼 [LinkedIn](https://www.linkedin.com/in/ahmad-wali-sharify-53baa5297?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
--  📱  [Telegram](https://t.me/AhmadwaliSh)
+## Selected work at Sharify Labs
+
+### [Estate Book](https://sharifylabs.com/work/estate-book/) · Multi-tenant real estate
+Property listings, client requirements, and follow-ups in one system. The API determines company scope from the signed-in user, and queued offline changes still go through server-side permission and subscription checks.  
+`React` `Express` `PostgreSQL` `PWA`
+
+### [Medica](https://sharifylabs.com/work/medica/) · Pharmacy operations
+Batch-level inventory and expiry tracking, barcode lookup at the sales counter, and returns that restore stock to the relevant batch.  
+`React` `Express` `Prisma` `PostgreSQL`
+
+### [AppGen](https://sharifylabs.com/work/appgen/) · Developer tooling
+A Go-based generator that produces a React frontend and Express API from one specification. It uses schema snapshots to identify additive changes and preserves supported custom code blocks across regeneration.  
+`Go` `React` `Express` `PostgreSQL` `SQLite`
+
+### [ShowPage](https://sharifylabs.com/work/showpage/) · Publishing platform
+A shareable home for projects, experience, and writing, with a stable public profile and individual article links.  
+`Next.js` `Supabase` `Vercel`
+
+[Browse the full product catalog](https://sharifylabs.com/products/) for café, wholesale, tailoring, accounting, and more.
+
+## Public code to explore
+
+- **[Inventory Management System](https://github.com/Ahmad-Wali-Sh/Inventory_management_system):** A React and Express project with PostgreSQL, warehouse stock sections, and a documented local setup.
+- **[Academic Portal](https://github.com/Ahmad-Wali-Sh/Portal):** An Express and Prisma backend for academic course administration, with a [separate React admin interface](https://github.com/Ahmad-Wali-Sh/Portal_Frontend_Admin_Panel).
+- **[LAN Chat](https://github.com/Ahmad-Wali-Sh/Chat-Application-Full-Stack):** A full-stack chat project designed for users on the same local network.
+
+## Engineering and teaching
+
+My main stack is **React, Next.js, TypeScript, Django, Node.js/Express, and PostgreSQL**. I’ve also deployed a Django-based pharmacy system on a local Windows network and taught full-stack development to around 100 students at Nanonet, from building interfaces and APIs to deploying complete applications.
